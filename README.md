@@ -2,7 +2,7 @@
 
 Tests of JEP-290
 
-[![Maven](https://github.com/thomasleplus/JEP-290/workflows/Maven/badge.svg)](https://github.com/thomasleplus/JEP-290/actions?query=workflow:"Maven")
+[![Maven](https://github.com/thomasleplus/JEP-290/actions/workflows/maven.yml/badge.svg?branch=main)](https://github.com/thomasleplus/JEP-290/actions?query=workflow:"Maven"+branch:main)
 
 ## Build
 
